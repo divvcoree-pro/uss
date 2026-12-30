@@ -1,0 +1,519 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Sumiya ♡</title>
+
+  <link rel="stylesheet" href="sumiya.css">
+
+  <link href="https://fonts.googleapis.com/css2?family=Caveat:wght@400;600;700&family=Fredoka:wght@400;500;600&family=Nunito:wght@400;600;700;800&family=Great+Vibes&display=swap" rel="stylesheet">
+</head>
+ 
+<body>
+
+  <div class="music-controls">
+    <button id="musicToggle">♫ Music</button>
+    <button id="soundToggle">✦ Sounds</button>
+  </div>
+
+  <audio id="bgMusic" src="audio/song.mp3" loop></audio>
+
+  <!-- PAGE 1 -->
+  <section class="scene active" id="scene1">
+    <div class="scene-fx"></div>
+
+    <div class="welcome-card">
+
+      <span class="decor decor-a">✿</span>
+      <span class="decor decor-b">✦</span>
+
+      <p class="eyebrow">A little story made with love</p>
+
+      <p class="date">31 / 12 / 2025</p>
+
+      <button class="secret-message-btn" id="secretMessageBtn" type="button">
+        ♡ A little secret
+      </button>
+
+      <p class="secret-message-text" id="secretMessageText" hidden>
+        You are my favourite part of our story. ♡
+      </p>
+
+      <h1>Happy 1st Year<br>of Us <span>♡</span></h1>
+
+      
+      <div class="couple standing">
+
+        <!-- BOY -->
+        <div class="character boy">
+          <svg viewBox="0 0 180 250" class="chibi">
+
+            <ellipse cx="90" cy="238" rx="45" ry="8" class="shadow"/>
+
+            <path d="M58 147 Q90 132 122 147 L132 207 Q90 218 48 207Z" class="shirt"/>
+
+            <path d="M65 204 L87 204 L84 231 L64 231Z
+                     M94 204 L116 204 L119 231 L98 231Z" class="pants"/>
+
+            <ellipse cx="72" cy="234" rx="20" ry="9" class="shoe"/>
+            <ellipse cx="109" cy="234" rx="20" ry="9" class="shoe"/>
+
+            <path d="M56 158 Q40 169 45 191" class="skin limb"/>
+            <path d="M124 158 Q141 170 135 190" class="skin limb"/>
+
+            <circle cx="90" cy="103" r="56" class="skin face"/>
+
+            <g class="hair">
+              <path d="M35 91 Q22 65 48 48 Q51 23 76 34
+                       Q91 13 108 33 Q133 24 139 50
+                       Q162 65 145 96 L132 112
+                       Q125 84 111 92 Q98 75 87 93
+                       Q70 77 59 97 Q47 84 43 111Z"/>
+            </g>
+
+            <g class="face-details">
+              <ellipse cx="70" cy="108" rx="7" ry="10" class="eye"/>
+              <ellipse cx="110" cy="108" rx="7" ry="10" class="eye"/>
+
+              <ellipse cx="73" cy="103" rx="2.5" ry="3" class="eye-glint"/>
+              <ellipse cx="113" cy="103" rx="2.5" ry="3" class="eye-glint"/>
+
+              <path d="M62 96 Q70 90 78 95" class="brow"/>
+              <path d="M102 95 Q110 90 118 96" class="brow"/>
+
+              <ellipse cx="60" cy="125" rx="10" ry="6" class="blush"/>
+              <ellipse cx="120" cy="125" rx="10" ry="6" class="blush"/>
+
+              <path d="M82 133 Q90 140 98 133"
+      class="mouth"
+      fill="none"
+      stroke="#754536"
+      stroke-width="2.5"
+      stroke-linecap="round"/>
+            </g>
+
+            <path d="M72 147 L90 157 L108 147" class="shirt-detail"/>
+            <text x="113" y="166" class="star-detail">✦</text>
+
+          </svg>
+        </div>
+
+        <!-- GIRL -->
+        <div class="character girl">
+          <svg viewBox="0 0 180 250" class="chibi">
+
+            <ellipse cx="90" cy="238" rx="45" ry="8" class="shadow"/>
+
+            <path d="M57 146 Q90 134 123 146 L127 203 L53 203Z" class="girl-shirt"/>
+
+            <path d="M58 198 L122 198 L132 220 L48 220Z" class="skirt"/>
+
+            <path d="M67 218 L86 218 L85 232 L67 232Z
+                     M96 218 L116 218 L115 232 L96 232Z" class="skin"/>
+
+            <ellipse cx="75" cy="235" rx="18" ry="8" class="shoe"/>
+            <ellipse cx="108" cy="235" rx="18" ry="8" class="shoe"/>
+
+            <path d="M55 158 Q40 171 46 191" class="skin limb"/>
+            <path d="M125 158 Q141 171 134 191" class="skin limb"/>
+
+            <circle cx="90" cy="103" r="55" class="skin face"/>
+
+            <g class="girl-hair">
+              <path d="M35 91 Q22 61 44 45 Q48 22 71 32
+                       Q89 13 108 32 Q133 24 139 50
+                       Q161 65 145 96 L143 176
+                       Q133 188 128 165 L132 111
+                       Q120 83 108 92 Q96 76 87 94
+                       Q70 77 59 97 Q47 85 43 111
+                       L48 171 Q40 187 35 170Z"/>
+            </g>
+
+            <g class="face-details">
+              <ellipse cx="70" cy="108" rx="7" ry="10" class="eye"/>
+              <ellipse cx="110" cy="108" rx="7" ry="10" class="eye"/>
+
+              <ellipse cx="73" cy="103" rx="2.5" ry="3" class="eye-glint"/>
+              <ellipse cx="113" cy="103" rx="2.5" ry="3" class="eye-glint"/>
+
+              <path d="M62 96 Q70 90 78 95" class="brow"/>
+              <path d="M102 95 Q110 90 118 96" class="brow"/>
+
+              <ellipse cx="60" cy="125" rx="10" ry="6" class="blush"/>
+              <ellipse cx="120" cy="125" rx="10" ry="6" class="blush"/>
+
+              <path d="M82 133 Q90 140 98 133"
+      class="mouth"
+      fill="none"
+      stroke="#754536"
+      stroke-width="2.5"
+      stroke-linecap="round"/>
+            </g>
+
+            <text x="43" y="71" class="bluebell-detail">✿</text>
+            <path d="M72 147 L90 157 L108 147" class="shirt-detail"/>
+
+          </svg>
+        </div>
+
+      </div>
+
+      <p class="welcome-message">
+        To my favourite person,<br>
+        here's a tiny little surprise for you.
+      </p>
+
+      <button class="main-btn" id="startBtn">Cute little moments ♡</button>
+
+      <span class="decor decor-c">✧</span>
+      <span class="decor decor-d">♡</span>
+
+    </div>
+  </section>
+
+
+  <!-- PAGE 2 -->
+  <section class="scene" id="scene2">
+    <div class="scene-fx"></div>
+
+    <div class="question-page">
+
+      <div class="heart-glow">♥</div>
+
+      <p class="eyebrow spaced">SUYA</p>
+
+      <h1 class="script-title">
+        Are you ready<br>for a surprise?
+      </h1>
+
+      <div id="loveQuestionButtons" class="button-row">
+
+        <button class="yes-btn" id="loveYesButton">
+          YES!
+        </button>
+
+        <button class="no-btn" id="loveNoButton">
+          NO 
+        </button>
+
+      </div>
+
+      <div id="loveAnswerMessage" hidden>
+        <h2 class="answer-title">Yayyy! ♡</h2>
+        <p class="answer-text">Okay so let's goooooo....</p>
+        <button class="main-btn" id="scene2Next">Next ♡</button>
+      </div>
+
+      <div class="star-cluster">✦ ✧ · ✦ · ✧</div>
+
+    </div>
+  </section>
+
+
+  <!-- PAGE 3 -->
+  <section class="scene" id="scene3">
+    <div class="scene-fx"></div>
+
+    <div class="collage-page">
+
+      <p class="eyebrow spaced">Little pieces of us</p>
+
+      <h1 class="script-title">Our memories ♡</h1>
+
+      <div class="memory-collage">
+
+        <figure class="memory photo-one">
+          <img src="photos/p1.jpg" alt="Memory one">
+          <figcaption>the beginning of something lovely ♡</figcaption>
+        </figure>
+
+        <figure class="memory photo-two">
+          <img src="photos/p2.jpg" alt="Memory two">
+          <figcaption>you make me smile ✦</figcaption>
+        </figure>
+
+        <figure class="memory photo-three">
+          <img src="photos/p3.jpg" alt="Memory three">
+          <figcaption>little moments, big feelings</figcaption>
+        </figure>
+
+        <figure class="memory photo-four">
+          <img src="photos/p4.jpg" alt="Memory four">
+          <figcaption>my favourite person</figcaption>
+        </figure>
+
+        <figure class="memory photo-five">
+          <img src="photos/p5.jpg" alt="Memory five">
+          <figcaption>somewhere between laughs and love ♡</figcaption>
+        </figure>
+
+        <figure class="memory photo-six">
+          <img src="photos/p6.jpg" alt="Memory six">
+          <figcaption>our tiny universe ✿</figcaption>
+        </figure>
+
+        <figure class="memory photo-seven">
+          <img src="photos/p7.jpg" alt="Memory seven">
+          <figcaption>and so many more...</figcaption>
+        </figure>
+
+        
+      </div>
+
+      <p class="collage-note">
+        Some moments deserve to stay forever...
+      </p>
+
+      <div class="nav-row">
+
+        <button class="secondary-btn" data-back="scene2">
+          ← Back
+        </button>
+
+        <button class="main-btn" id="collageNext">
+          Next ♡
+        </button>
+
+      </div>
+
+    </div>
+  </section>
+
+
+  <!-- PAGE 4 -->
+  <section class="scene" id="scene4">
+    <div class="scene-fx"></div>
+
+    <div class="music-poster">
+
+      <p class="eyebrow spaced">A song that reminds me</p>
+
+      <h1 class="script-title poster-title">Love Story ♡</h1>
+
+      <div class="poster-content">
+
+        <div class="vinyl-wrap">
+
+          <div class="vinyl">
+            <div class="vinyl-label">♡</div>
+          </div>
+
+          <div class="music-notes">♫ ♪ ♬</div>
+
+        </div>
+
+        <div class="poster-photos">
+
+          <img src="photos/ph1.jpg" alt="Photo one" class="poster-photo pp1">
+          <img src="photos/ph2.jpg" alt="Photo two" class="poster-photo pp2">
+          <img src="photos/ph3.jpg" alt="Photo three" class="poster-photo pp3">
+          <img src="photos/ph4.jpg" alt="Photo four" class="poster-photo pp4">
+
+        </div>
+
+      </div>
+
+      <p class="poster-caption">
+        If this were a movie, we'd be my favourite scene.
+      </p>
+
+      <div class="nav-row">
+
+        <button class="secondary-btn" data-back="scene3">
+          ← Back
+        </button>
+
+        <button class="main-btn" id="posterNext">
+          Next ♡
+        </button>
+
+      </div>
+
+    </div>
+  </section>
+
+
+  <!-- PAGE 5 -->
+  <section class="scene" id="scene5">
+    <div class="scene-fx"></div>
+
+    <div class="proposal-page">
+
+      <p class="eyebrow spaced">one day US!!!</p>
+
+      <h1 class="script-title">
+        Will you be<br>my forever love?
+      </h1>
+
+      <div class="proposal-couple">
+
+        <div class="character girl proposer">
+
+          <svg viewBox="0 0 180 250" class="chibi">
+
+            <ellipse cx="90" cy="238" rx="42" ry="8" class="shadow"/>
+
+            <circle cx="90" cy="99" r="53" class="skin face"/>
+
+            <g class="girl-hair">
+              <path d="M35 88 Q23 61 44 45 Q48 22 71 32
+                       Q89 13 108 32 Q133 24 139 50
+                       Q161 65 145 96 L143 177
+                       Q133 188 128 165 L132 110
+                       Q120 83 108 92 Q96 76 87 94
+                       Q70 77 59 97 Q47 85 43 111
+                       L48 171 Q40 187 35 170Z"/>
+            </g>
+
+            <g class="face-details">
+              <ellipse cx="70" cy="104" rx="7" ry="10" class="eye"/>
+              <ellipse cx="110" cy="104" rx="7" ry="10" class="eye"/>
+
+              <ellipse cx="73" cy="99" rx="2.5" ry="3" class="eye-glint"/>
+              <ellipse cx="113" cy="99" rx="2.5" ry="3" class="eye-glint"/>
+
+              <path d="M62 96 Q70 90 78 95" class="brow"/>
+              <path d="M102 95 Q110 90 118 96" class="brow"/>
+
+              <ellipse cx="60" cy="122" rx="10" ry="6" class="blush"/>
+              <ellipse cx="120" cy="122" rx="10" ry="6" class="blush"/>
+
+              <path d="M82 132 Q90 140 98 132" class="mouth"/>
+            </g>
+
+            <path d="M57 145 Q90 137 121 151 L124 182 L77 187Z" class="girl-shirt"/>
+
+            <path d="M77 182 L130 188 L119 214 L72 211Z" class="skirt"/>
+
+            <path d="M73 211 Q87 225 109 222" class="skin"/>
+            <path d="M109 222 Q132 220 143 229" class="shoe"/>
+
+            <path d="M53 159 Q37 184 68 188" class="skin limb"/>
+            <path d="M117 160 Q143 174 137 190" class="skin limb"/>
+
+            <g class="ring-offer">
+              <rect x="126" y="169" width="23" height="16" rx="4" class="ringbox"/>
+              <path d="M126 169 L137 157 L149 169" class="ringbox-lid"/>
+              <circle cx="138" cy="160" r="5" class="ring"/>
+            </g>
+
+          </svg>
+
+        </div>
+
+
+        <div class="character boy receiver">
+
+          <svg viewBox="0 0 180 250" class="chibi">
+
+            <ellipse cx="90" cy="238" rx="45" ry="8" class="shadow"/>
+
+            <path d="M57 147 Q90 132 122 147 L132 207 Q90 218 48 207Z" class="shirt"/>
+
+            <path d="M65 204 L87 204 L84 231 L64 231Z
+                     M94 204 L116 204 L119 231 L98 231Z" class="pants"/>
+
+            <ellipse cx="72" cy="234" rx="20" ry="9" class="shoe"/>
+            <ellipse cx="109" cy="234" rx="20" ry="9" class="shoe"/>
+
+            <path d="M56 158 Q40 169 45 191" class="skin limb"/>
+            <path d="M124 158 Q141 170 135 190" class="skin limb"/>
+
+            <circle cx="90" cy="103" r="56" class="skin face"/>
+
+            <g class="hair">
+              <path d="M35 91 Q22 65 48 48 Q51 23 76 34
+                       Q91 13 108 33 Q133 24 139 50
+                       Q162 65 145 96 L132 112
+                       Q125 84 111 92 Q98 75 87 93
+                       Q70 77 59 97 Q47 84 43 111Z"/>
+            </g>
+
+            <g class="face-details surprised">
+              <ellipse cx="70" cy="108" rx="8" ry="12" class="eye"/>
+              <ellipse cx="110" cy="108" rx="8" ry="12" class="eye"/>
+
+              <ellipse cx="73" cy="102" rx="2.5" ry="3" class="eye-glint"/>
+              <ellipse cx="113" cy="102" rx="2.5" ry="3" class="eye-glint"/>
+
+              <path d="M62 96 Q70 90 78 95" class="brow"/>
+              <path d="M102 95 Q110 90 118 96" class="brow"/>
+
+              <ellipse cx="60" cy="125" rx="10" ry="6" class="blush"/>
+              <ellipse cx="120" cy="125" rx="10" ry="6" class="blush"/>
+
+              <ellipse cx="90" cy="135" rx="7" ry="9" class="mouth"/>
+            </g>
+
+            <text x="130" y="90" class="star-detail">✦</text>
+
+          </svg>
+
+        </div>
+
+      </div>
+
+
+      <div class="proposal-buttons">
+
+        <button class="yes-btn proposal-yes" id="proposalYes">
+          YES!
+        </button>
+
+        <button class="no-btn proposal-no" id="proposalNo">
+          NO!
+        </button>
+
+      </div>
+
+      <div class="proposal-hearts"></div>
+
+      <button class="secondary-btn proposal-back" data-back="scene4">
+        ← Back
+      </button>
+
+    </div>
+  </section>
+
+
+  <!-- PAGE 6 -->
+  <!-- ORIGINAL CENTERED CELEBRATION LAYOUT PRESERVED -->
+  <section class="scene" id="scene6">
+    <div class="scene-fx"></div>
+
+    <canvas id="fireworks"></canvas>
+
+    <div class="celebration-lights"></div>
+
+    <div class="final-page">
+
+      <div class="final-heart">♥</div>
+
+      <p class="eyebrow spaced">A thousand little sparks</p>
+
+      <h1 class="script-title">Happy us ♡</h1>
+
+      <div id="loveMessage" class="love-message"></div>
+
+      <p class="final-line">
+        I love you veryyyy muchh!🤎
+      </p>
+
+      <button class="main-btn" id="replayBtn">
+        Relive our story ♡
+      </button>
+
+    </div>
+  </section>
+
+  <!-- PHOTO LIGHTBOX -->
+<div class="photo-lightbox" id="photoLightbox" hidden>
+  <button class="lightbox-close" id="lightboxClose" type="button">×</button>
+  <img id="lightboxImage" src="" alt="Enlarged memory">
+</div>
+
+  <script src="sumiya.js"></script>
+
+</body>
+</html>
